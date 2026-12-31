@@ -6,9 +6,11 @@ import Education from './Education';
 import Pricing from './Pricing';
 import OpenAccount from '../OpenAccount';
 import Footer from '../Footer';
+import Navbar from '../Navbar';
 function Homepage() {
     return (
         <div>
+            <Navbar />
             <Hero />
             <Awards />
             <Stats />
