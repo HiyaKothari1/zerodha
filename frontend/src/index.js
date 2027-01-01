@@ -12,5 +12,3 @@ root.render(
     </div>
   </React.StrictMode>
 );
-
-reportWebVitals();
